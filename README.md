@@ -76,24 +76,18 @@ filenames shown below.
 
 ### Dashboard
 
-```{=html}
-<!-- SCREENSHOT PLACEHOLDER 1: Dashboard -->
-```
-![Nexus AI Workspace Dashboard](docs/screenshots/dashboard.png)
+<img width="1902" height="907" alt="Dashboard" src="https://github.com/user-attachments/assets/9d6f2ae0-9b21-4758-99aa-e64d3bbd2df3" />
 
 ### Documents
 
-```{=html}
-<!-- SCREENSHOT PLACEHOLDER 2: Documents -->
-```
-![Nexus AI Workspace Documents](docs/screenshots/documents.png)
+<img width="1897" height="902" alt="Documents 1" src="https://github.com/user-attachments/assets/266e9e37-af85-4517-b296-b2fa2c8932e8" />
+<img width="1897" height="906" alt="Documents 2" src="https://github.com/user-attachments/assets/c7179c74-2e6e-4369-9204-2ea134d6cc11" />
+
 
 ### AI Chat
 
-```{=html}
-<!-- SCREENSHOT PLACEHOLDER 3: AI Chat -->
-```
-![Nexus AI Workspace AI Chat](docs/screenshots/chat.png)
+<img width="1902" height="906" alt="Chat" src="https://github.com/user-attachments/assets/c2e923b7-3cb4-4747-ad62-173c623727e1" />
+
 
 ## Features
 
